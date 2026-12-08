@@ -1,3 +1,39 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <plugins>
+  <pyqgis_plugin name="KBGiTR  Lokalizator działek" version="4.2.02">
+    <description>Wyszukiwanie działek z filtrami TERYT, zoom do obiektu.</description>
+    <about>Wtyczka lokalizująca działki w warstwach QGIS z obsługą słownika TERYT.</about>
+    <version>4.2.02</version>
+    <qgis_minimum_version>3.44.11</qgis_minimum_version>
+    <qgis_maximum_version>4.4.0</qgis_maximum_version>
+    <file_name>Lokalizator_KBGITR.4.2.02.zip</file_name>
+    <download_url>https://kbgitr-gis.github.io/KBGiTR-plugins-v4/plugins/Lokalizator_KBGITR.4.2.02.zip</download_url>
+    <author_name>Tomasz Kamiński</author_name>
+    <category>Plugins</category>
+    <homepage />
+    <tracker />
+    <repository />
+    <tags />
+    <changelog />
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+  </pyqgis_plugin>
+  <pyqgis_plugin name="KBGiTR  GeoView v4.0.1.1" version="4.0.1.1">
+    <description>Google Earth Pro i GeoStreet</description>
+    <about>Eksport widocznych warstw QGIS do Google Earth Pro oraz zsynchronizowany widok Google Street View</about>
+    <version>4.0.1.1</version>
+    <qgis_minimum_version>3.44.11</qgis_minimum_version>
+    <qgis_maximum_version>4.4.0</qgis_maximum_version>
+    <file_name>KBGiTR_GeoView.4.0.1.1.zip</file_name>
+    <download_url>https://kbgitr-gis.github.io/KBGiTR-plugins-v4/plugins/KBGiTR_GeoView.4.0.1.1.zip</download_url>
+    <author_name>Tomasz Kamiński</author_name>
+    <category>Vector</category>
+    <homepage />
+    <tracker />
+    <repository />
+    <tags />
+    <changelog />
+    <experimental>True</experimental>
+    <deprecated>False</deprecated>
+  </pyqgis_plugin>
 </plugins>
